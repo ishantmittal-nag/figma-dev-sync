@@ -1,0 +1,42 @@
+Findings against Figma node 1:2 (LoginForm):
+
+High: The card visual style is different from Figma.
+Figma uses a black card with no radius/shadow and a thin light border.
+Your implementation uses themed background, rounded corners, and elevation in LoginPage.css:18, LoginPage.css:20, LoginPage.css:21.
+High: Content structure does not match the design.
+Figma has only title, two bare input rectangles, and one button.
+Current UI adds subtitle, field labels, validation message area, and form behavior text in LoginPage.jsx:25, LoginPage.jsx:28, LoginPage.jsx:39, Input.jsx:6.
+High: Typography drift on heading and button.
+Figma shows lowercase sign in, regular weight, 40px; button label LOGIN appears large and regular.
+Current heading is 32px semibold and button is 16px semibold in LoginPage.css:26, LoginPage.css:28, Button.css:4, Button.css:6.
+Medium: Spacing and sizing are not the same geometry as Figma.
+Figma geometry is fixed: card about 286x354, inputs about 194x72, button about 188x69.
+Current layout is responsive and width-driven with max width 360 and auto-sized controls in LoginPage.css:16, Input.css:24, Button.css:2.
+Medium: Theme system introduces non-Figma states.
+Figma node is a single light-canvas composition.
+App uses tokenized colors plus dark mode overrides in tokens.css:36, and page background from tokens in index.css:14.
+
+Requirements to sync design and development:
+
+Lock a source-of-truth decision.
+Decide if parity target is pixel-perfect for node 1:2 or design-intent with reusable product components.
+Right now code is design-system-first while Figma node is frame-first.
+Define explicit token mappings for this screen.
+Add screen-scoped tokens for exact dimensions and typography used in Figma: card width/height, input width/height, button width/height, title size/weight/case, border colors.
+Freeze light theme for this specific page if exact Figma match is required.
+Create a Figma-variant contract for components.
+Input component: allow unlabeled visual variant matching bare rectangle style.
+Button component: add fixed-size variant with exact text style.
+Login container: add variant without shadow/radius/subtitle/error text.
+Align copy and casing rules.
+Use exact strings from Figma (sign in, LOGIN) for the matched variant.
+Keep product copy (subtitle, validation text) in a separate functional variant.
+Introduce a drift-check workflow.
+Capture measurements from Figma (or plugin export) and store as acceptance criteria.
+Add a visual regression snapshot for this page at fixed viewport.
+Run a checklist on every sync: dimensions, type scale, color values, spacing, optional elements visibility.
+Sync process between design and code teams.
+Design requirement: publish component-level specs for each variant instead of only a frame.
+Dev requirement: implement variant props and map each Figma variant to one code variant.
+Joint requirement: review drift from screenshots before merging.
+Assumption I used: your active implementation is in LoginPage.jsx:6. If you want, I can now do the next step and produce a concrete change list file-by-file (exact CSS/JSX edits) to reach pixel parity with that Figma node.
