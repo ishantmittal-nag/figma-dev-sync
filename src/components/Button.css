@@ -4,7 +4,7 @@
   font-size: var(--font-size-md);
   font-family: var(--font-family);
   font-weight: 600;
-  color: #ffffff;
+  color: #805a5a;
   background: var(--color-primary);
   border: none;
   border-radius: var(--radius-sm);
@@ -17,7 +17,7 @@
 }
 
 .btn:active:not(:disabled) {
-  transform: scale(0.98);
+  transform: scale(0.95);
 }
 
 .btn:disabled {
