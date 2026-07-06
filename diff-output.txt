@@ -1,0 +1,8 @@
+Loaded 43 Figma values
+Loaded 26 CSS tokens
+
+Found 8 drift(s)
+Wrote DRIFT_REPORT.md
+Wrote figma-code-diff.json
+
+⚠️ Drift detected. Review DRIFT_REPORT.md for details.

@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-07-06T06:31:41.475Z",
+  "hasDrift": true,
+  "driftCount": 8,
+  "diffs": [
+    {
+      "name": "Canvas background",
+      "status": "MISMATCH",
+      "figmaValue": "#FFFFFF",
+      "codeValue": "#0F0F0F",
+      "expectedValue": "#D9D9D9"
+    },
+    {
+      "name": "Card background",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": "#000000",
+      "codeValue": null,
+      "expectedValue": "#000000"
+    },
+    {
+      "name": "Input 1 border",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": "#B09A9A",
+      "codeValue": null,
+      "expectedValue": "#B09A9A"
+    },
+    {
+      "name": "Button background",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": "#4E85F2",
+      "codeValue": null,
+      "expectedValue": "#4E85F2"
+    },
+    {
+      "name": "Button text color",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": "#FFFFFF",
+      "codeValue": null,
+      "expectedValue": "#FFFFFF"
+    },
+    {
+      "name": "Card width",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": 286,
+      "codeValue": null,
+      "expectedValue": 286
+    },
+    {
+      "name": "Card height",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": 354,
+      "codeValue": null,
+      "expectedValue": 354
+    },
+    {
+      "name": "Button font size",
+      "status": "MISSING_IN_CODE",
+      "figmaValue": 40,
+      "codeValue": null,
+      "expectedValue": 40
+    }
+  ]
+}
