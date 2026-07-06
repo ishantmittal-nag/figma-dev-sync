@@ -1,0 +1,545 @@
+{
+    "name": "dev-design-async",
+    "lastModified": "2026-07-04T07:28:32Z",
+    "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/f4b526ca-00ae-4e02-9761-7bcedb9922c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCWUGMW74H%2F20260702%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260702T000000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1ef4e85e06073d8256ebc6a6278de2ec5a354002a62c16fa3fd7befe773ea852",
+    "version": "2372221707332604327",
+    "role": "owner",
+    "editorType": "figma",
+    "linkAccess": "org_view",
+    "nodes": {
+        "1:2": {
+            "document": {
+                "id": "1:2",
+                "name": "LoginForm",
+                "type": "FRAME",
+                "scrollBehavior": "SCROLLS",
+                "children": [
+                    {
+                        "id": "1:15",
+                        "name": "Login Form",
+                        "type": "COMPONENT",
+                        "scrollBehavior": "SCROLLS",
+                        "children": [
+                            {
+                                "id": "1:13",
+                                "name": "input-field",
+                                "type": "INSTANCE",
+                                "scrollBehavior": "SCROLLS",
+                                "componentId": "1:5",
+                                "overrides": [
+                                    {
+                                        "id": "1:13",
+                                        "overriddenFields": [
+                                            "name"
+                                        ]
+                                    }
+                                ],
+                                "children": [],
+                                "blendMode": "PASS_THROUGH",
+                                "clipsContent": true,
+                                "background": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.0,
+                                            "g": 0.0,
+                                            "b": 0.0,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "fills": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.0,
+                                            "g": 0.0,
+                                            "b": 0.0,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokes": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.83974367380142212,
+                                            "g": 0.67152571678161621,
+                                            "b": 0.67152571678161621,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokeWeight": 1.0,
+                                "strokeAlign": "INSIDE",
+                                "backgroundColor": {
+                                    "r": 0.0,
+                                    "g": 0.0,
+                                    "b": 0.0,
+                                    "a": 1.0
+                                },
+                                "absoluteBoundingBox": {
+                                    "x": 106.0,
+                                    "y": 428.0,
+                                    "width": 194.0,
+                                    "height": 72.0
+                                },
+                                "absoluteRenderBounds": {
+                                    "x": 106.0,
+                                    "y": 428.0,
+                                    "width": 194.0,
+                                    "height": 72.0
+                                },
+                                "constraints": {
+                                    "vertical": "TOP",
+                                    "horizontal": "LEFT"
+                                },
+                                "effects": [],
+                                "interactions": [],
+                                "complexStrokeProperties": {
+                                    "strokeType": "BASIC"
+                                }
+                            },
+                            {
+                                "id": "1:7",
+                                "name": "input-field",
+                                "type": "INSTANCE",
+                                "scrollBehavior": "SCROLLS",
+                                "componentId": "1:5",
+                                "overrides": [
+                                    {
+                                        "id": "1:7",
+                                        "overriddenFields": [
+                                            "fills",
+                                            "individualStrokeWeights",
+                                            "name",
+                                            "strokeWeight",
+                                            "strokes"
+                                        ]
+                                    }
+                                ],
+                                "children": [],
+                                "blendMode": "PASS_THROUGH",
+                                "clipsContent": true,
+                                "background": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.0,
+                                            "g": 0.0,
+                                            "b": 0.0,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "fills": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.0,
+                                            "g": 0.0,
+                                            "b": 0.0,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokes": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.68910259008407593,
+                                            "g": 0.60406905412673950,
+                                            "b": 0.60406905412673950,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokeWeight": 1.0,
+                                "strokeAlign": "INSIDE",
+                                "backgroundColor": {
+                                    "r": 0.0,
+                                    "g": 0.0,
+                                    "b": 0.0,
+                                    "a": 1.0
+                                },
+                                "absoluteBoundingBox": {
+                                    "x": 106.0,
+                                    "y": 344.0,
+                                    "width": 194.0,
+                                    "height": 72.0
+                                },
+                                "absoluteRenderBounds": {
+                                    "x": 106.0,
+                                    "y": 344.0,
+                                    "width": 194.0,
+                                    "height": 72.0
+                                },
+                                "constraints": {
+                                    "vertical": "TOP",
+                                    "horizontal": "LEFT"
+                                },
+                                "effects": [],
+                                "interactions": [],
+                                "complexStrokeProperties": {
+                                    "strokeType": "BASIC"
+                                }
+                            },
+                            {
+                                "id": "1:14",
+                                "name": "button-login",
+                                "type": "INSTANCE",
+                                "scrollBehavior": "SCROLLS",
+                                "componentId": "1:11",
+                                "overrides": [],
+                                "children": [
+                                    {
+                                        "id": "I1:14;1:10",
+                                        "name": "LOGIN",
+                                        "type": "TEXT",
+                                        "scrollBehavior": "SCROLLS",
+                                        "blendMode": "PASS_THROUGH",
+                                        "fills": [
+                                            {
+                                                "blendMode": "NORMAL",
+                                                "type": "SOLID",
+                                                "color": {
+                                                    "r": 1.0,
+                                                    "g": 1.0,
+                                                    "b": 1.0,
+                                                    "a": 1.0
+                                                }
+                                            }
+                                        ],
+                                        "strokes": [],
+                                        "strokeWeight": 1.0,
+                                        "strokeAlign": "OUTSIDE",
+                                        "absoluteBoundingBox": {
+                                            "x": 136.0,
+                                            "y": 527.0,
+                                            "width": 145.0,
+                                            "height": 47.0
+                                        },
+                                        "absoluteRenderBounds": {
+                                            "x": 139.52272033691406,
+                                            "y": 536.51135253906250,
+                                            "width": 115.21662902832031,
+                                            "height": 29.88635253906250
+                                        },
+                                        "constraints": {
+                                            "vertical": "TOP",
+                                            "horizontal": "LEFT"
+                                        },
+                                        "characters": "LOGIN",
+                                        "characterStyleOverrides": [],
+                                        "styleOverrideTable": {},
+                                        "lineTypes": [
+                                            "NONE"
+                                        ],
+                                        "lineIndentations": [
+                                            0
+                                        ],
+                                        "style": {
+                                            "fontFamily": "Inter",
+                                            "fontPostScriptName": null,
+                                            "fontStyle": "Regular",
+                                            "fontWeight": 400,
+                                            "fontSize": 40.0,
+                                            "textAlignHorizontal": "LEFT",
+                                            "textAlignVertical": "TOP",
+                                            "letterSpacing": 0.0,
+                                            "lineHeightPx": 48.409088134765625,
+                                            "lineHeightPercent": 100.0,
+                                            "lineHeightUnit": "INTRINSIC_%"
+                                        },
+                                        "layoutVersion": 5,
+                                        "effects": [],
+                                        "interactions": [],
+                                        "complexStrokeProperties": {
+                                            "strokeType": "BASIC"
+                                        }
+                                    }
+                                ],
+                                "blendMode": "PASS_THROUGH",
+                                "clipsContent": true,
+                                "background": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.30559664964675903,
+                                            "g": 0.51997077465057373,
+                                            "b": 0.94871801137924194,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "fills": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 0.30559664964675903,
+                                            "g": 0.51997077465057373,
+                                            "b": 0.94871801137924194,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokes": [],
+                                "strokeWeight": 1.0,
+                                "strokeAlign": "INSIDE",
+                                "backgroundColor": {
+                                    "r": 0.30559664964675903,
+                                    "g": 0.51997077465057373,
+                                    "b": 0.94871801137924194,
+                                    "a": 1.0
+                                },
+                                "absoluteBoundingBox": {
+                                    "x": 112.0,
+                                    "y": 520.0,
+                                    "width": 188.0,
+                                    "height": 69.0
+                                },
+                                "absoluteRenderBounds": {
+                                    "x": 112.0,
+                                    "y": 520.0,
+                                    "width": 188.0,
+                                    "height": 69.0
+                                },
+                                "constraints": {
+                                    "vertical": "TOP",
+                                    "horizontal": "LEFT"
+                                },
+                                "effects": [],
+                                "interactions": [],
+                                "complexStrokeProperties": {
+                                    "strokeType": "BASIC"
+                                }
+                            },
+                            {
+                                "id": "1:12",
+                                "name": "sign in",
+                                "type": "TEXT",
+                                "scrollBehavior": "SCROLLS",
+                                "blendMode": "PASS_THROUGH",
+                                "fills": [
+                                    {
+                                        "blendMode": "NORMAL",
+                                        "type": "SOLID",
+                                        "color": {
+                                            "r": 1.0,
+                                            "g": 1.0,
+                                            "b": 1.0,
+                                            "a": 1.0
+                                        }
+                                    }
+                                ],
+                                "strokes": [],
+                                "strokeWeight": 1.0,
+                                "strokeAlign": "OUTSIDE",
+                                "absoluteBoundingBox": {
+                                    "x": 124.0,
+                                    "y": 275.0,
+                                    "width": 146.0,
+                                    "height": 37.0
+                                },
+                                "absoluteRenderBounds": {
+                                    "x": 126.10227203369141,
+                                    "y": 284.0,
+                                    "width": 117.14488983154297,
+                                    "height": 38.63635253906250
+                                },
+                                "constraints": {
+                                    "vertical": "TOP",
+                                    "horizontal": "LEFT"
+                                },
+                                "characters": "sign in",
+                                "characterStyleOverrides": [],
+                                "styleOverrideTable": {},
+                                "lineTypes": [
+                                    "NONE"
+                                ],
+                                "lineIndentations": [
+                                    0
+                                ],
+                                "style": {
+                                    "fontFamily": "Inter",
+                                    "fontPostScriptName": null,
+                                    "fontStyle": "Regular",
+                                    "fontWeight": 400,
+                                    "fontSize": 40.0,
+                                    "textAlignHorizontal": "LEFT",
+                                    "textAlignVertical": "TOP",
+                                    "letterSpacing": 0.0,
+                                    "lineHeightPx": 48.409088134765625,
+                                    "lineHeightPercent": 100.0,
+                                    "lineHeightUnit": "INTRINSIC_%"
+                                },
+                                "layoutVersion": 5,
+                                "effects": [],
+                                "interactions": [],
+                                "complexStrokeProperties": {
+                                    "strokeType": "BASIC"
+                                }
+                            }
+                        ],
+                        "blendMode": "PASS_THROUGH",
+                        "clipsContent": true,
+                        "background": [
+                            {
+                                "blendMode": "NORMAL",
+                                "type": "SOLID",
+                                "color": {
+                                    "r": 0.0,
+                                    "g": 0.0,
+                                    "b": 0.0,
+                                    "a": 1.0
+                                }
+                            }
+                        ],
+                        "fills": [
+                            {
+                                "blendMode": "NORMAL",
+                                "type": "SOLID",
+                                "color": {
+                                    "r": 0.0,
+                                    "g": 0.0,
+                                    "b": 0.0,
+                                    "a": 1.0
+                                }
+                            }
+                        ],
+                        "strokes": [],
+                        "strokeWeight": 1.0,
+                        "strokeAlign": "INSIDE",
+                        "backgroundColor": {
+                            "r": 0.0,
+                            "g": 0.0,
+                            "b": 0.0,
+                            "a": 1.0
+                        },
+                        "absoluteBoundingBox": {
+                            "x": 58.0,
+                            "y": 260.0,
+                            "width": 286.0,
+                            "height": 354.0
+                        },
+                        "absoluteRenderBounds": {
+                            "x": 58.0,
+                            "y": 260.0,
+                            "width": 286.0,
+                            "height": 354.0
+                        },
+                        "constraints": {
+                            "vertical": "TOP",
+                            "horizontal": "LEFT"
+                        },
+                        "effects": [],
+                        "interactions": [],
+                        "complexStrokeProperties": {
+                            "strokeType": "BASIC"
+                        }
+                    }
+                ],
+                "blendMode": "PASS_THROUGH",
+                "clipsContent": true,
+                "background": [
+                    {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                            "r": 1.0,
+                            "g": 1.0,
+                            "b": 1.0,
+                            "a": 1.0
+                        }
+                    }
+                ],
+                "fills": [
+                    {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                            "r": 1.0,
+                            "g": 1.0,
+                            "b": 1.0,
+                            "a": 1.0
+                        }
+                    }
+                ],
+                "strokes": [],
+                "strokeWeight": 1.0,
+                "strokeAlign": "INSIDE",
+                "backgroundColor": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0,
+                    "a": 1.0
+                },
+                "absoluteBoundingBox": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "width": 402.0,
+                    "height": 874.0
+                },
+                "absoluteRenderBounds": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "width": 402.0,
+                    "height": 874.0
+                },
+                "constraints": {
+                    "vertical": "TOP",
+                    "horizontal": "LEFT"
+                },
+                "exportSettings": [
+                    {
+                        "suffix": "",
+                        "format": "PNG",
+                        "constraint": {
+                            "type": "SCALE",
+                            "value": 1.0
+                        }
+                    }
+                ],
+                "effects": [],
+                "interactions": [],
+                "complexStrokeProperties": {
+                    "strokeType": "BASIC"
+                }
+            },
+            "components": {
+                "1:15": {
+                    "key": "e3baaccbaf764df92d12dca47148068d604fb9da",
+                    "name": "Login Form",
+                    "description": "",
+                    "remote": false,
+                    "documentationLinks": []
+                },
+                "1:5": {
+                    "key": "41177766e5e1ec438b92add85977ea797cd93681",
+                    "name": "Frame 2",
+                    "description": "",
+                    "remote": false,
+                    "documentationLinks": []
+                },
+                "1:11": {
+                    "key": "768e2005ef83fc4e64b714064a3254109e1ee8a9",
+                    "name": "button-login",
+                    "description": "",
+                    "remote": false,
+                    "documentationLinks": []
+                }
+            },
+            "componentSets": {},
+            "schemaVersion": 0,
+            "styles": {}
+        }
+    }
+}
