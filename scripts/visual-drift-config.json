@@ -1,0 +1,38 @@
+{
+  "fileKey": "Sx4AoblSLIz7ArUJxtkABL",
+  "scale": 2,
+  "threshold": 0.1,
+  "diffDir": "drift-diff",
+  "figmaTokenEnv": "FIGMA_TOKEN",
+  "storybookBuildDir": "storybook-static",
+  "storybookPort": 6007,
+  "components": [
+    {
+      "name": "LoginPage",
+      "figmaNodeId": "1:2",
+      "stories": [
+        { "name": "default", "storyId": "pages-login-page--default" }
+      ]
+    },
+    {
+      "name": "Button",
+      "figmaNodeId": "1:14",
+      "stories": [
+        { "name": "default", "storyId": "components-button--default" },
+        { "name": "disabled", "storyId": "components-button--disabled" },
+        { "name": "submit", "storyId": "components-button--submit" },
+        { "name": "longText", "storyId": "components-button--long-text" }
+      ]
+    },
+    {
+      "name": "Input",
+      "figmaNodeId": "1:13",
+      "stories": [
+        { "name": "default", "storyId": "components-input--default" },
+        { "name": "filled", "storyId": "components-input--filled" },
+        { "name": "withError", "storyId": "components-input--with-error" },
+        { "name": "password", "storyId": "components-input--password" }
+      ]
+    }
+  ]
+}

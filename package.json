@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "chromatic": "npx chromatic"
+    "chromatic": "npx chromatic",
+    "drift": "node scripts/visual-drift.mjs",
+    "drift:threshold": "node scripts/visual-drift.mjs --threshold 0.05"
   },
   "dependencies": {
     "pixelmatch": "^7.2.0",

@@ -1,0 +1,87 @@
+name: Figma Visual Drift Detection
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      threshold:
+        description: 'Pixel diff threshold (0-1, default 0.1)'
+        default: '0.1'
+        type: number
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  visual-drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Storybook
+        run: npm run build-storybook
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      - name: Run visual drift detection
+        run: |
+          node scripts/visual-drift.mjs \
+            --threshold "${{ inputs.threshold || '0.1' }}"
+        env:
+          FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
+          DRIFT_THRESHOLD: ${{ inputs.threshold || '0.1' }}
+
+      - name: Upload drift artifacts
+        if: always() # Upload even on failure
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-drift-diffs-${{ github.run_number }}
+          path: |
+            drift-diff/
+            visual-drift-report.md
+            figma-reference/
+          retention-days: 30
+          compression-level: 1
+
+      - name: Comment PR with drift summary
+        if: failure() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { readFileSync } = require('fs');
+            let report = '';
+            try { report = readFileSync('visual-drift-report.md', 'utf-8'); } catch (e) {}
+            const body = report
+              ? `## 🔍 Visual Drift Detected\n\n${report}\n\n📦 Diff artifacts uploaded in the workflow run. Review and merge if acceptable.`
+              : '## 🔍 Visual Drift Detection Failed\n\nDrift check could not complete. Check the workflow logs for details.';
+
+            github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: body
+            })
+
+      - name: Fail on high drift
+        if: failure()
+        run: |
+          echo "::warning::Visual drift exceeds threshold. Check the drifted artifacts above."
+          exit 1

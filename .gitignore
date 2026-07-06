@@ -23,4 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
+# Visual drift artifacts (recreated by `node scripts/visual-drift.mjs`)
+figma-reference/
+drift-diff/
+visual-drift-report.md
 
+# Storybook static build
+storybook-static/
